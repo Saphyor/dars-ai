@@ -1524,6 +1524,73 @@
             color: #0369a1 !important;
             border-color: #7dd3fc !important;
         }
+        /* Hide top yellow advisory bar to keep header ultra-clean (legal rules remain in login gate + footer) */
+        #micConsentAdvisory {
+            display: none !important;
+        }
+        /* Clean up noisy sub-badges in panel headers */
+        .btn-edit-indicator, #targetSubTitle {
+            display: none !important;
+        }
+        body.theme-light .app-footer,
+        body.theme-light footer,
+        body.theme-light .ask-ai-bar {
+            background: #ffffff !important;
+            border-top: 1px solid #dbe4f0 !important;
+            color: #475569 !important;
+        }
+        body.theme-light .ask-ai-bar span,
+        body.theme-light .app-footer a {
+            color: #334155 !important;
+        }
+        body.theme-light .ask-ai-bar button {
+            background: linear-gradient(135deg, #4f46e5, #0284c7) !important;
+            color: #ffffff !important;
+            border: none !important;
+        }
+        /* Replace random yellow pills with cohesive indigo/slate/sky accents */
+        body.theme-light .user-role-badge.role-admin,
+        body.theme-light #activeRoleBadge {
+            background: #eef2ff !important;
+            border: 1px solid #c7d2fe !important;
+            color: #4338ca !important;
+        }
+        body.theme-light .btn-star-pill {
+            background: #f8fafc !important;
+            border: 1px solid #cbd5e1 !important;
+            color: #334155 !important;
+        }
+        body.theme-light .btn-star-pill:hover {
+            border-color: #4f46e5 !important;
+            color: #4f46e5 !important;
+        }
+        body.theme-light .btn-sim-test {
+            background: #eef2ff !important;
+            border: 1px solid #c7d2fe !important;
+            color: #4338ca !important;
+        }
+        body.theme-light .speech-lang-strip,
+        body.theme-light .konspekt-assistant-strip {
+            background: #f8fafc !important;
+            border-bottom: 1px solid #e2e8f0 !important;
+        }
+        body.theme-light .btn-speech-lang,
+        body.theme-light .btn-target-lang {
+            background: #ffffff !important;
+            border: 1px solid #cbd5e1 !important;
+            color: #475569 !important;
+        }
+        body.theme-light .btn-speech-lang.active,
+        body.theme-light .btn-target-lang.active {
+            background: #eff6ff !important;
+            border-color: #3b82f6 !important;
+            color: #1d4ed8 !important;
+        }
+        body.theme-light #btnBatchRetranslate {
+            background: #eef2ff !important;
+            border-color: #818cf8 !important;
+            color: #4338ca !important;
+        }
         body.theme-light .engine-badge {
             background: #dcfce7 !important;
             color: #15803d !important;
